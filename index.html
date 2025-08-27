@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1 class="main-title">Todo List Manager</h1>
+        
+        <!-- Add Item Section -->
+        <div class="add-item-section">
+            <h2>Add New Task</h2>
+            <form id="addTaskForm" class="add-form">
+                <div class="input-group">
+                    <label for="taskName">Task Name</label>
+                    <input type="text" id="taskName" placeholder="Enter task name" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="taskDate">Deadline</label>
+                    <input type="date" id="taskDate" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="taskPriority">Priority</label>
+                    <select id="taskPriority" required>
+                        <option value="">Select Priority</option>
+                        <option value="high">High</option>
+                        <option value="medium">Medium</option>
+                        <option value="low">Low</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="add-btn">
+                    <i class="fas fa-plus"></i> Add Task
+                </button>
+            </form>
+        </div>
+
+        <!-- Tasks Sections -->
+        <div class="tasks-container">
+            <!-- Today's Tasks -->
+            <div class="task-section">
+                <h2 class="section-title">
+                    <i class="fas fa-calendar-day"></i> Today's Tasks
+                </h2>
+                <div id="todayTasks" class="tasks-list">
+                    <!-- Tasks will be populated here -->
+                </div>
+            </div>
+
+            <!-- Future Tasks -->
+            <div class="task-section">
+                <h2 class="section-title">
+                    <i class="fas fa-calendar-alt"></i> Future Tasks
+                </h2>
+                <div id="futureTasks" class="tasks-list">
+                    <!-- Tasks will be populated here -->
+                </div>
+            </div>
+
+            <!-- Completed Tasks -->
+            <div class="task-section">
+                <h2 class="section-title">
+                    <i class="fas fa-check-circle"></i> Completed Tasks
+                </h2>
+                <div id="completedTasks" class="tasks-list">
+                    <!-- Tasks will be populated here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
